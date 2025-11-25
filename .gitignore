@@ -1,0 +1,26 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Artefacts d'entraînement YOLO
+runs/
+results/
+*.pt
+
+# MLflow local (si jamais utilisé)
+mlruns/
+
+# DVC cache (ne pas tracker si tu utilises un remote)
+.dvc/cache/
+
+# Données non suivies par DVC
+data/**/
+!data/*.dvc  # Garde uniquement les fichiers .dvc
