@@ -23,8 +23,8 @@ services:
       MINIO_ROOT_USER: minio
       MINIO_ROOT_PASSWORD: minio12345
     ports:
-      - "9000:9000"
-      - "9001:9001"
+      - "9800:9000"
+      - "9801:9001"
     volumes:
       - miniodata:/data
 
@@ -38,7 +38,7 @@ services:
       MINIO_ROOT_USER: minio
       MINIO_ROOT_PASSWORD: minio12345
     command: |
-      mc alias set local http://minio:9000 ${MINIO_ROOT_USER} ${MINIO_ROOT_PASSWORD} && \
+      mc alias set local http://minio:9800 ${MINIO_ROOT_USER} ${MINIO_ROOT_PASSWORD} && \
       mc mb -p local/mlflow-artifacts || true && \
       mc anonymous set download local/mlflow-artifacts || true
     restart: "no"
