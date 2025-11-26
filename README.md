@@ -58,7 +58,7 @@ Ce tableau formalise la décision de promotion du modèle basée sur l'analyse d
 | **Arguments CONTRE** | L'entraînement est **très court** (3 époques) et sur un **mini-dataset** (personne unique), ce qui augmente fortement le risque de surapprentissage (Overfitting) et de mauvaise généralisation. |
 | **Compromis** | Le modèle représente le **meilleur compromis performance/coût/latence** pour le budget d'expérimentation alloué. |
 | **Risques** | **Faible généralisation** sur des images réelles avec des conditions et des classes variées. Nécessite une validation approfondie en `Staging`. |
-| **Décision Finale** | Le modèle identifié (Run ID: *[...]* ) est promu au statut **`Staging`** dans le Model Registry. |
+| **Décision Finale** | Le modèle identifié 635115a0b93b47bfa26f5ceb603d6189 est promu au statut **`Staging`** dans le Model Registry. |
 
 
 
